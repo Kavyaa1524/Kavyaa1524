@@ -77,6 +77,6 @@ Python project for analyzing student marks.
 
 ## Connect With Me
 
-- GitHub: [Kavyaa1524](https://github.com/Kavyaa1524)
+- GitHub: https://github.com/Kavyaa1524
 - LinkedIn: www.linkedin.com/in/kavyapoojary
 
